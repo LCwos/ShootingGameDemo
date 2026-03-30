@@ -1,0 +1,25 @@
+# Unity 生成的文件夹
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# 打包后的可执行文件（你的 Demo 文件夹）
+/Demo/
+
+# 编译生成的文件
+*.csproj
+*.sln
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+
+# IDE 相关
+.svn/
+.idea/
+.vs/
+.DS_Store
