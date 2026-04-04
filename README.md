@@ -8,7 +8,7 @@
 
 \## 技术栈
 
-\- 客户端：Unity 2022.3 + Mirror
+\- 客户端：Unity 2022.3（团结1.8.2） + Mirror
 
 \- 认证服务器：Node.js + Express + JWT + bcrypt
 
