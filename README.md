@@ -45,13 +45,13 @@
 
 ### 聊天 GC 优化
 
-- **优化前**（字符串拼接）：每次发送消息产生约 **3.6 KB** 的 GC 分配。
-- **优化后**（StringBuilder + 限制消息数量）：每次发送消息 GC 分配降至 **34 B**，减少约 **99%**。
+**优化前**（字符串拼接）  
+![优化前](Docs/Images/chat_gc_before.png)  
+*GC 分配：3.6 KB*
 
-
- [优化前](Docs/Images/chat_gc_before.png) 
-[优化后](Docs/Images/chat_gc_after.png) 
-
+**优化后**（StringBuilder + 限制消息数量）  
+![优化后](Docs/Images/chat_gc_after.png)  
+*GC 分配：34 B*
 
 \## 演示视频
 
