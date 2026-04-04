@@ -49,8 +49,8 @@
 - **优化后**（StringBuilder + 限制消息数量）：每次发送消息 GC 分配降至 **34 B**，减少约 **99%**。
 
 
- ![优化前](Docs/Images/chat_gc_before.png) 
-![优化后](Docs/Images/chat_gc_after.png) |
+ [优化前](Docs/Images/chat_gc_before.png) 
+[优化后](Docs/Images/chat_gc_after.png) 
 
 
 \## 演示视频
