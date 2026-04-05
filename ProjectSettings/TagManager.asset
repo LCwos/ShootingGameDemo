@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - gold
+  - Gun
+  - Bullet
+  - ground
+  - wall
+  - enemy
+  - weapon
+  - content
+  - MiniMapCam
+  - MiniMapUI
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - plane
+  - Water
+  - UI
+  - player
+  - gun
+  - Pickup
+  - enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
